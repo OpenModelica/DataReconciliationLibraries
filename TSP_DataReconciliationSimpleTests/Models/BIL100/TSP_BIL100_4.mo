@@ -149,5 +149,5 @@ equation
     __OpenModelica_simulationFlags(
       lv="LOG_STDOUT,LOG_ASSERT,LOG_STATS",
       s="dassl",
-      sx="modelica://EDF_NewDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.TSP_BIL100_4_Inputs.csv"));
+      sx="modelica://EDF_NewDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.TSP_BIL100_4_Inputs.csv"));
 end TSP_BIL100_4;

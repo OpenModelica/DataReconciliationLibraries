@@ -33,5 +33,5 @@ equation
       lv="LOG_JAC", eps = "0.023",
 
       s="dassl",
-      sx="modelica://ModelicaDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.VDI2048Example_Corrected_Inputs.csv"));
+      sx="modelica://ModelicaDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.VDI2048Example_Corrected_Inputs.csv"));
 end VDI2048Example_Corrected;

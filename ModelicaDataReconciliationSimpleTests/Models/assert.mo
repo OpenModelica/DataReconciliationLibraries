@@ -14,5 +14,5 @@ equation
       lv="LOG_JAC",
       eps="0.0023",
       s="dassl",
-      sx="modelica://ModelicaDataReconciliationSimpleTests/resources/model_assert_DR.csv"));
+      sx="modelica://ModelicaDataReconciliationSimpleTests/Resources/model_assert_DR.csv"));
 end assert;

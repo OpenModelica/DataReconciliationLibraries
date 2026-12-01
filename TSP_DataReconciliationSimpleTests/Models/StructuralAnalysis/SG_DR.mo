@@ -49,6 +49,6 @@ equation
     __OpenModelica_simulationFlags(
       lv="LOG_JAC",
       s="dassl",
-      sx="modelica://TSP_DataReconciliationSimpleTests/resources/SG_DR_OS.csv",
+      sx="modelica://TSP_DataReconciliationSimpleTests/Resources/SG_DR_OS.csv",
       variableFilter=".*"));
 end SG_DR;
