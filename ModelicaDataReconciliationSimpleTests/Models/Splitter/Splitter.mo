@@ -24,5 +24,5 @@ equation
       lv="LOG_JAC", eps = "0.023",
 
       s="dassl",
-      sx="modelica://ModelicaDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.Splitter_Inputs.csv"));
+      sx="modelica://ModelicaDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.Splitter_Inputs.csv"));
 end Splitter;

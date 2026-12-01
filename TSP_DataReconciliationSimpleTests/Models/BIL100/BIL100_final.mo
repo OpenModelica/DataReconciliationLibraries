@@ -127,5 +127,5 @@ model BIL100_final
     __OpenModelica_simulationFlags(
       lv="LOG_STDOUT,LOG_ASSERT,LOG_STATS",
       s="dassl",
-      sx="modelica://EDF_NewDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.BIL100_final_Inputs.csv"));
+      sx="modelica://EDF_NewDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.BIL100_final_Inputs.csv"));
 end BIL100_final;

@@ -16,12 +16,12 @@ testsuite and on [libraries.openmodelica.org](https://libraries.openmodelica.org
 Every model to be tested has an `experiment` annotation, and its reconciliation
 settings, measurements (`sx`) and correlation matrix (`cx`) in the
 `__OpenModelica_simulationFlags` annotation, with the input files as `modelica://`
-URIs into the library's `resources` directory:
+URIs into the library's `Resources` directory:
 
 ```mo
 annotation (experiment(StartTime=0, StopTime=1),
   __OpenModelica_simulationFlags(lv="LOG_JAC", eps="0.023", s="dassl",
-    sx="modelica://ModelicaDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.DistillationTower_Inputs.csv"));
+    sx="modelica://ModelicaDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.DistillationTower_Inputs.csv"));
 ```
 
 Run it with the data reconciliation module and `-reconcile`:
@@ -30,7 +30,7 @@ Run it with the data reconciliation module and `-reconcile`:
 setCommandLineOptions("--preOptModules+=dataReconciliation");
 loadModel(ModelicaDataReconciliationSimpleTests);
 simulate(ModelicaDataReconciliationSimpleTests.Models.DistillationTower,
-  simflags="-reconcile -lv=LOG_JAC -eps=0.023 -s=dassl -sx=modelica://ModelicaDataReconciliationSimpleTests/resources/NewDataReconciliationSimpleTests.DistillationTower_Inputs.csv");
+  simflags="-reconcile -lv=LOG_JAC -eps=0.023 -s=dassl -sx=modelica://ModelicaDataReconciliationSimpleTests/Resources/NewDataReconciliationSimpleTests.DistillationTower_Inputs.csv");
 ```
 
 The simulation writes `<model>.html`, the reconciliation report, next to the
